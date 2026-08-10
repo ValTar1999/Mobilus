@@ -29,12 +29,12 @@ const ProjectsPage = () => {
         </motion.span>
       </div>
       <div className="grid md:grid-cols-2 gap-y-32 md:gap-y-28 xl:gap-y-20 mt-10 xl:mt-20">
-        {Projects.slice(0).map((project, idx) => (
+        {[...Projects].map((project, idx) => ({ project, idx })).reverse().map(({ project, idx }, orderIdx) => (
           <motion.div
             key={idx}
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.3 + idx * 0.15 }}
+            transition={{ duration: 1, ease: [0.22, 1, 0.36, 1], delay: 0.3 + orderIdx * 0.15 }}
             viewport={{ once: true, amount: 0 }}
           >
             <Link to={`/project/${idx + 1}`} className='group'>

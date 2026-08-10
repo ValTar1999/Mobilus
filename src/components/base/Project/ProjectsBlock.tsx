@@ -27,7 +27,7 @@ const Project = () => {
           viewport={{ once: true, amount: 0 }}
           className="grid grid-cols-2 gap-5"
         >
-          {Projects.slice(0, 4).map((project, idx) => (
+          {[...Projects].map((project, idx) => ({ project, idx })).reverse().slice(0, 4).map(({ project, idx }) => (
             <Link to={`/project/${idx + 1}`} className='relative group border border-transparent hover:border-zinc-900 transition-all duration-500' key={idx}>
               <img 
                 src={project.rooms[0]?.imgs[0]} 
