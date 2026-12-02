@@ -80,6 +80,7 @@ import P11img2 from '../images/projects/project-11/photo_2.jpg'
 import P11img3 from '../images/projects/project-11/photo_3.jpg'
 import P11img4 from '../images/projects/project-11/photo_4.jpg'
 import P11img5 from '../images/projects/project-11/photo_5.jpg'
+import P11img6 from '../images/projects/project-11/photo_6.jpg'
 
 // Img Project 10
 import P10img1 from '../images/projects/project-10/photo_18_2026-03-08_21-46-40.jpg'
@@ -524,7 +525,7 @@ export const Projects = [
       },
       {
         title: { ro: 'Sala principală', ru: 'Основной зал' },
-        imgs: [P11img4]
+        imgs: [P11img4, P11img6]
       },
       {
         title: { ro: 'Scară', ru: 'Лестница' },
