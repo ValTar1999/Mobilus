@@ -520,7 +520,7 @@ export const Projects = [
       },
       {
         title: { ro: 'Zona bar', ru: 'Барная зона' },
-        imgs: [P11img1, P11img2]
+        imgs: [P11img1]
       },
       {
         title: { ro: 'Sala principală', ru: 'Основной зал' },
