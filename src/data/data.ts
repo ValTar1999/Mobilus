@@ -74,6 +74,13 @@ import P9img12 from '../images/projects/project-9/photo_15_2026-03-08_21-46-40.j
 import P9img13 from '../images/projects/project-9/photo_2_2026-03-08_21-46-40.jpg'
 import P9img14 from '../images/projects/project-9/photo_3_2026-03-08_21-46-40.jpg'
 
+// Img Project 11
+import P11img1 from '../images/projects/project-11/photo_1.jpg'
+import P11img2 from '../images/projects/project-11/photo_2.jpg'
+import P11img3 from '../images/projects/project-11/photo_3.jpg'
+import P11img4 from '../images/projects/project-11/photo_4.jpg'
+import P11img5 from '../images/projects/project-11/photo_5.jpg'
+
 // Img Project 10
 import P10img1 from '../images/projects/project-10/photo_18_2026-03-08_21-46-40.jpg'
 import P10img2 from '../images/projects/project-10/photo_20_2026-03-08_21-46-40.jpg'
@@ -483,6 +490,45 @@ export const Projects = [
       {
         title: { ro: 'Living', ru: 'Гостиная' },
         imgs: [P10img8]
+      }
+    ]
+  },
+  // Img Project 11
+  {
+    name: { ro: 'Lili Bakery', ru: 'Lili Bakery' },
+    yers: '2026',
+    city: { ro: 'Chișinău', ru: 'Кишинёв' },
+    m2: 150,
+    description: {
+      ro: [
+        'În acest proiect am realizat mobilier și elemente de interior la comandă pentru cafeneaua Lili Bakery din Chișinău — un spațiu comercial cu o atmosferă romantică și rafinată, inspirat din estetica franceză.',
+        'Am executat mobilierul pentru zona de bar cu tejghea din lemn masiv și blat din piatră artificială, banchete tapițate în catifea roz-teracotă cu forme organice și rotunjite, rafturi decorative și mobilier de serviciu cu fațade din lemn frezat.',
+        'Un element distinctiv al proiectului este scara în spirală cu trepte tapițate în catifea, care îmbină eleganța cu funcționalitatea. Iluminarea LED ambientală și elementele decorative din MDF frezat completează atmosfera unică a localului.',
+        'Rezultatul este un interior coerent și memorabil, în care fiecare piesă de mobilier contribuie la identitatea vizuală a brandului Lili Bakery.'
+      ],
+      ru: [
+        'В этом проекте мы изготовили мебель и элементы интерьера на заказ для кафе Lili Bakery в Кишинёве — коммерческого пространства с романтической и утончённой атмосферой, вдохновлённой французской эстетикой.',
+        'Мы выполнили мебель для барной зоны с деревянной столешницей и поверхностью из искусственного камня, банкетки, обитые велюром цвета терракоты с органическими округлыми формами, декоративные стеллажи и сервисную мебель с фасадами из фрезерованного дерева.',
+        'Отдельным акцентом проекта стала винтовая лестница с велюровой обивкой ступеней, сочетающая элегантность и функциональность. Атмосферная LED-подсветка и декоративные элементы из фрезерованного МДФ создают уникальный образ заведения.',
+        'В результате получился цельный и запоминающийся интерьер, в котором каждый предмет мебели работает на визуальную идентичность бренда Lili Bakery.'
+      ]
+    },
+    rooms: [
+      {
+        title: { ro: 'Zona lounge', ru: 'Лаунж-зона' },
+        imgs: [P11img3]
+      },
+      {
+        title: { ro: 'Zona bar', ru: 'Барная зона' },
+        imgs: [P11img1, P11img2]
+      },
+      {
+        title: { ro: 'Sala principală', ru: 'Основной зал' },
+        imgs: [P11img4]
+      },
+      {
+        title: { ro: 'Scară', ru: 'Лестница' },
+        imgs: [P11img5]
       }
     ]
   }
