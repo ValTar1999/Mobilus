@@ -1,8 +1,8 @@
 const translations = {
   ro: {
     nav: {
-      home: "Acasa",
-      about: "Despre Noi",
+      home: "Acasă",
+      about: "Despre noi",
       projects: "Proiecte",
       contact: "Contacte"
     },
@@ -12,18 +12,18 @@ const translations = {
     },
     infobox: {
       years: "ani",
-      founded: "Fondat in 2016",
+      founded: "Fondat în 2016",
       pro: "PRO",
-      pro_desc: "Comanda - 10 profesioniști",
+      pro_desc: "Echipă de 10 profesioniști",
       projects: "Peste 150 de proiecte implementate"
     },
     projectsBlock: {
-      title: "Proiectele Interesante",
+      title: "Proiecte interesante",
       desc: "Fiecare piesă de mobilier creată de noi spune o poveste. Ne implicăm cu pasiune în proiecte diverse – de la amenajări elegante de living și dormitoare, până la spații de lucru optimizate și bucătării funcționale. Fiecare proiect este o provocare pe care o transformăm în soluții personalizate, adaptate nevoilor și stilului fiecărui client."
     },
     projectsPage: {
       title: "Proiecte Master Mobilus",
-      desc: "Proiectele noastre reflectă dorințele clienților transformați în mobilier funcțional, estetic și durabil, adaptat perfect fiecărui spațiu."
+      desc: "Proiectele noastre reflectă dorințele clienților, transformate în mobilier funcțional, estetic și durabil, adaptat perfect fiecărui spațiu."
     },
     about: {
       title: "Despre Master Mobilus",
@@ -32,8 +32,8 @@ const translations = {
       block2_title: "2. Producție",
       block2_desc: "După aprobarea designului, mobilierul este produs în atelierele noastre, folosind materiale de calitate superioară precum:",
       block2_list: [
-        "Pal DSP (în diverse nuanțe și texturi)",
-        "MDF vopsit, laminat sau șponuit",
+        "PAL DSP (în diverse nuanțe și texturi)",
+        "MDF vopsit, laminat sau furniruit",
         "Fațade din sticlă și oglinzi",
         "Blaturi din piatră artificială",
         "Furnitură premium Blum sau Hettich"
@@ -45,11 +45,11 @@ const translations = {
       block4_desc: "Oferim garanție pentru toate lucrările noastre și ne asigurăm că mobilierul rezistă în timp, atât din punct de vedere estetic, cât și funcțional."
     },
     footer: {
-      contact: "Numar de contact",
+      contact: "Număr de contact",
       social: "Social",
       email: "Email"
     },
-    notFound: "Project not found."
+    notFound: "Proiectul nu a fost găsit."
   },
   ru: {
     nav: {
@@ -64,14 +64,14 @@ const translations = {
     },
     infobox: {
       years: "лет",
-      founded: "Основано в 2016",
+      founded: "Основана в 2016 году",
       pro: "ПРО",
-      pro_desc: "Команда - 10 профессионалов",
+      pro_desc: "Команда из 10 профессионалов",
       projects: "Более 150 реализованных проектов"
     },
     projectsBlock: {
       title: "Интересные проекты",
-      desc: "Каждая созданная нами мебель рассказывает свою историю. Мы с энтузиазмом работаем над разными проектами — от элегантных гостиных и спален до оптимизированных рабочих пространств и функциональных кухонь. Каждый проект — это вызов, который мы превращаем в индивидуальные решения, адаптированные к потребностям и стилю каждого клиента."
+      desc: "Каждый созданный нами предмет мебели рассказывает свою историю. Мы с энтузиазмом работаем над разными проектами — от элегантных гостиных и спален до оптимизированных рабочих пространств и функциональных кухонь. Каждый проект — это вызов, который мы превращаем в индивидуальные решения, адаптированные к потребностям и стилю каждого клиента."
     },
     projectsPage: {
       title: "Проекты Master Mobilus",
@@ -80,15 +80,15 @@ const translations = {
     about: {
       title: "О Master Mobilus",
       block1_title: "1. Консультация и проектирование",
-      block1_desc: "Всё начинается с обсуждения. Мы выслушиваем пожелания и потребности клиента, делаем замеры и предлагаем индивидуальные решения. Дизайн создаётся с учётом интерьера, эргономики и функциональности, используя реалистичные рендеры для чёткого представления результата.",
+      block1_desc: "Всё начинается с обсуждения. Мы выслушиваем пожелания и потребности клиента, делаем замеры и предлагаем индивидуальные решения. Мы создаём дизайн с учётом стиля интерьера, эргономики и функциональности, используя реалистичные рендеры для чёткого представления результата.",
       block2_title: "2. Производство",
       block2_desc: "После утверждения дизайна мебель изготавливается в нашей мастерской из высококачественных материалов, таких как:",
       block2_list: [
-        "DSP (разные оттенки и текстуры)",
-        "MDF крашеный, ламинированный или шпонированный",
+        "ДСП (разные оттенки и текстуры)",
+        "МДФ крашеный, ламинированный или шпонированный",
         "Фасады из стекла и зеркал",
         "Столешницы из искусственного камня",
-        "Фурнитура Blum или Hettich премиум-класса"
+        "Фурнитура премиум-класса Blum или Hettich"
       ],
       block2_desc2: "Каждая деталь выполняется с точностью и вниманием.",
       block3_title: "3. Профессиональный монтаж",

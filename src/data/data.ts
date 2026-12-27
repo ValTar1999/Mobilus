@@ -101,19 +101,19 @@ import P10img12 from '../images/projects/project-10/photo_31_2026-03-08_21-46-40
 
 export const Projects = [
   {
-    name: { ro: 'Project_1', ru: 'Проект_1' },
+    name: { ro: 'Proiect_1', ru: 'Проект_1' },
     yers: '2024',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 92,
     description: {
       ro: [
         'În acest proiect am realizat mobilier la comandă pentru întreaga locuință: living, bucătărie, antreu și dormitor. Fiecare piesă a fost concepută pentru a se integra perfect în spațiu, îmbinând estetica modernă cu funcționalitatea de zi cu zi.',
-        'Am utilizat materiale de înaltă calitate: pal DSP, MDF laminat, fațade din sticlă, fațade cu oglindă, mânere profil din aluminiu, bandă LED pentru iluminare ambientală, furnitură Blum pentru un plus de durabilitate și confort la utilizare, precum și blat din piatră artificială, rezistent și ușor de întreținut.',
+        'Am utilizat materiale de înaltă calitate: PAL DSP, MDF laminat, fațade din sticlă, fațade cu oglindă, mânere profil din aluminiu, bandă LED pentru iluminare ambientală, furnitură Blum pentru un plus de durabilitate și confort la utilizare, precum și blat din piatră artificială, rezistent și ușor de întreținut.',
         'Proiectul reflectă atenția la detalii și dorința de a crea un ambient unitar, modern și practic, adaptat nevoilor clientului și specificului fiecărei încăperi.'
       ],
       ru: [
         'В этом проекте мы изготовили мебель на заказ для всей квартиры: гостиной, кухни, прихожей и спальни. Каждая деталь была спроектирована так, чтобы идеально вписаться в пространство, сочетая современную эстетику с повседневной функциональностью.',
-        'Мы использовали высококачественные материалы: DSP, ламинированный МДФ, фасады из стекла, фасады с зеркалом, алюминиевые профильные ручки, светодиодную ленту для атмосферной подсветки, фурнитуру Blum для долговечности и комфорта, а также столешницу из искусственного камня, прочную и простую в уходе.',
+        'Мы использовали высококачественные материалы: ДСП, ламинированный МДФ, фасады из стекла, фасады с зеркалом, алюминиевые профильные ручки, светодиодную ленту для атмосферной подсветки, фурнитуру Blum для долговечности и комфорта, а также столешницу из искусственного камня, прочную и простую в уходе.',
         'Проект отражает внимание к деталям и стремление создать единое, современное и практичное пространство, адаптированное к потребностям клиента и особенностям каждой комнаты.'
       ]
     },
@@ -123,7 +123,7 @@ export const Projects = [
         imgs: [P1img1],
       },
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P1img2, P1img5],
       },
       {
@@ -138,31 +138,31 @@ export const Projects = [
   },
   // Img Project 2
   {
-    name: { ro: 'Project_2', ru: 'Проект_2' },
+    name: { ro: 'Proiect_2', ru: 'Проект_2' },
     yers: '2024',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 180,
     description: {
       ro: [
         'Acest proiect a inclus realizarea de mobilier la comandă pentru living, bucătărie și garderobă, cu accent pe simplitate, funcționalitate și texturi naturale.',
-        'Pentru construcția mobilierului și finisajele interioare au fost utilizate materiale de calitate superioară: MDF șponuit, pal DSP, fațade din sticlă, mânere profil din aluminiu, bandă LED pentru iluminare ambientală, furnitură Blum pentru fiabilitate, precum și blat din piatră artificială în zona bucătăriei.',
-        'Un element distinctiv al proiectului îl reprezintă panourile decorative din MDF șponuit aplicate pe perete, care adaugă căldură, profunzime vizuală și coerență estetică întregului ambient.',
+        'Pentru construcția mobilierului și finisajele interioare au fost utilizate materiale de calitate superioară: MDF furniruit, PAL DSP, fațade din sticlă, mânere profil din aluminiu, bandă LED pentru iluminare ambientală, furnitură Blum pentru fiabilitate, precum și blat din piatră artificială în zona bucătăriei.',
+        'Un element distinctiv al proiectului îl reprezintă panourile decorative din MDF furniruit aplicate pe perete, care adaugă căldură, profunzime vizuală și coerență estetică întregului ambient.',
         'Rezultatul este un spațiu modern și bine echilibrat, în care finisajele naturale se îmbină cu soluțiile inteligente de organizare.'
       ],
       ru: [
         'В этом проекте была изготовлена мебель на заказ для гостиной, кухни и гардеробной с акцентом на простоту, функциональность и натуральные текстуры.',
-        'Для изготовления мебели и отделки использовались высококачественные материалы: шпонированный МДФ, DSP, фасады из стекла, алюминиевые профильные ручки, светодиодная лента для подсветки, фурнитура Blum для надежности, а также столешница из искусственного камня на кухне.',
+        'Для изготовления мебели и отделки использовались высококачественные материалы: шпонированный МДФ, ДСП, фасады из стекла, алюминиевые профильные ручки, светодиодная лента для подсветки, фурнитура Blum для надежности, а также столешница из искусственного камня на кухне.',
         'Особенностью проекта стали декоративные панели из шпонированного МДФ на стене, которые добавляют уюта, визуальной глубины и эстетической целостности всему интерьеру.',
         'В результате получилось современное и сбалансированное пространство, где натуральные отделки сочетаются с умными решениями для хранения.'
       ]
     },
     rooms: [
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P2img3, P2img4]
       },
       {
-        title: { ro: 'Garderoba', ru: 'Гардеробная' },
+        title: { ro: 'Garderobă', ru: 'Гардеробная' },
         imgs: [P2img2]
       },
       {
@@ -173,25 +173,25 @@ export const Projects = [
   },
   // Img Project 3
   {
-    name: { ro: 'Project_3', ru: 'Проект_3' },
+    name: { ro: 'Proiect_3', ru: 'Проект_3' },
     yers: '2024',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 96,
     description: {
       ro: [
         'În acest proiect am realizat mobilier la comandă pentru bucătărie, baie și dormitor, cu un design aerisit și elegant, bazat pe tonuri deschise de alb, care conferă luminozitate și senzație de spațiu.',
-        'Pentru execuție am folosit materiale de calitate: MDF vopsit, pal DSP, blat din piatră artificială și iluminare LED integrată pentru un ambient plăcut și funcțional. Mobilierul este completat cu furnitură Hettich, cunoscută pentru fiabilitate și sisteme inovatoare, care asigură deschideri și închideri line și confort în utilizare.',
+        'Pentru execuție am folosit materiale de calitate: MDF vopsit, PAL DSP, blat din piatră artificială și iluminare LED integrată pentru un ambient plăcut și funcțional. Mobilierul este completat cu furnitură Hettich, cunoscută pentru fiabilitate și sisteme inovatoare, care asigură deschideri și închideri line și confort în utilizare.',
         'Fiecare element a fost proiectat pentru a optimiza spațiul și a oferi soluții inteligente de depozitare, creând astfel un ambient modern, funcțional și plăcut.'
       ],
       ru: [
         'В этом проекте мы изготовили мебель на заказ для кухни, ванной и спальни с легким и элегантным дизайном на основе светлых тонов, придающих пространству свет и ощущение простора.',
-        'Для изготовления использовались качественные материалы: крашеный МДФ, DSP, столешница из искусственного камня и интегрированная LED-подсветка для приятной и функциональной атмосферы. Мебель дополнена фурнитурой Hettich, известной своей надежностью и инновационными системами, обеспечивающими плавное открытие и закрытие и комфорт в использовании.',
+        'Для изготовления использовались качественные материалы: крашеный МДФ, ДСП, столешница из искусственного камня и интегрированная LED-подсветка для приятной и функциональной атмосферы. Мебель дополнена фурнитурой Hettich, известной своей надежностью и инновационными системами, обеспечивающими плавное открытие и закрытие и комфорт в использовании.',
         'Каждый элемент был спроектирован для оптимизации пространства и создания умных решений для хранения, формируя современную, функциональную и приятную атмосферу.'
       ]
     },
     rooms: [
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P3img1, P3img3]
       },
       {
@@ -206,20 +206,20 @@ export const Projects = [
   },
   // Img Project 4
   {
-    name: { ro: 'Project_4', ru: 'Проект_4' },
+    name: { ro: 'Proiect_4', ru: 'Проект_4' },
     yers: '2024',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 75,
     description: {
       ro: [
         'Acest proiect include mobilier realizat la comandă pentru bucătărie, living și dormitor, conceput într-un stil modern și rafinat, cu accente subtile de gri deschis care adaugă eleganță și prospețime spațiului.',
-        'Materialele folosite sunt pal DSP în nuanță gri deschis, ce conferă luminozitate și sofisticare, și MDF șponuit cu finisaj lemnos, care aduce căldură și textură naturală. Pentru suprafețe funcționale și durabile, a fost ales un blat din piatră artificială, perfect integrat în design.',
+        'Materialele folosite sunt PAL DSP în nuanță gri deschis, ce conferă luminozitate și sofisticare, și MDF furniruit cu finisaj lemnos, care aduce căldură și textură naturală. Pentru suprafețe funcționale și durabile, a fost ales un blat din piatră artificială, perfect integrat în design.',
         'Mobilierul combină funcționalitatea cu designul curat, oferind soluții practice și estetice. Proiectul este completat cu furnitură Hettich și iluminare LED, care accentuează liniile mobilierului și creează o atmosferă plăcută în fiecare încăpere.',
         'Rezultatul este un spațiu echilibrat, modern și armonios, adaptat perfect nevoilor și preferințelor clientului.'
       ],
       ru: [
         'Этот проект включает мебель на заказ для кухни, гостиной и спальни, выполненную в современном и изысканном стиле с легкими акцентами светло-серого цвета, придающими пространству элегантность и свежесть.',
-        'Использованные материалы: DSP светло-серого оттенка для света и утонченности, шпонированный МДФ с древесной текстурой для уюта и натуральности. Для функциональных и долговечных поверхностей выбрана столешница из искусственного камня, идеально интегрированная в дизайн.',
+        'Использованные материалы: ДСП светло-серого оттенка для света и утонченности, шпонированный МДФ с древесной текстурой для уюта и натуральности. Для функциональных и долговечных поверхностей выбрана столешница из искусственного камня, идеально интегрированная в дизайн.',
         'Мебель сочетает функциональность с чистым дизайном, предлагая практичные и эстетичные решения. Проект дополнен фурнитурой Hettich и LED-подсветкой, подчеркивающей линии мебели и создающей приятную атмосферу в каждой комнате.',
         'В результате получилось сбалансированное, современное и гармоничное пространство, идеально адаптированное к потребностям и предпочтениям клиента.'
       ]
@@ -230,7 +230,7 @@ export const Projects = [
         imgs: [P4img1]
       },
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P4img2]
       },
       {
@@ -241,20 +241,20 @@ export const Projects = [
   },
   // Img Project 5
   {
-    name: { ro: 'Project_5', ru: 'Проект_5' },
+    name: { ro: 'Proiect_5', ru: 'Проект_5' },
     yers: '2025',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 84,
     description: {
       ro: [
         'Acest proiect a inclus realizarea de mobilier la comandă pentru living, bucătărie, baie și două dormitoare, cu un design contemporan bazat pe contrastul elegant dintre nuanțele închise și deschise de gri.',
-        'Pentru execuție au fost folosite materiale atent alese: pal DSP în tonuri de gri închis și deschis, MDF șponuit în nuanță închisă pentru un aspect natural și sofisticat, profil de aluminiu pentru mânerele integrate, bandă LED pentru iluminare ambientală și funcțională, precum și blat realizat din DSP, integrat armonios în ansamblul bucătăriei.',
+        'Pentru execuție au fost folosite materiale atent alese: PAL DSP în tonuri de gri închis și deschis, MDF furniruit în nuanță închisă pentru un aspect natural și sofisticat, profil de aluminiu pentru mânerele integrate, bandă LED pentru iluminare ambientală și funcțională, precum și blat realizat din DSP, integrat armonios în ansamblul bucătăriei.',
         'Mobilierul a fost proiectat pentru a răspunde nevoilor de depozitare și organizare, fără a compromite estetica. Jocul de culori și texturi creează un ambient echilibrat, cu accente moderne și linii curate.',
         'Rezultatul este un spațiu coerent și funcțional, în care materialele rezistente și designul atent contribuie la o locuință practică și estetică.'
       ],
       ru: [
         'В этом проекте была изготовлена мебель на заказ для гостиной, кухни, ванной и двух спален с современным дизайном, основанным на элегантном контрасте темно-серых и светло-серых оттенков.',
-        'Для изготовления использовались тщательно подобранные материалы: DSP темных и светлых оттенков серого, шпонированный МДФ темного цвета для натурального и изысканного вида, алюминиевый профиль для интегрированных ручек, светодиодная лента для атмосферной и функциональной подсветки, а также столешница из DSP, гармонично интегрированная в кухонный ансамбль.',
+        'Для изготовления использовались тщательно подобранные материалы: ДСП темных и светлых оттенков серого, шпонированный МДФ темного цвета для натурального и изысканного вида, алюминиевый профиль для интегрированных ручек, светодиодная лента для атмосферной и функциональной подсветки, а также столешница из ДСП, гармонично интегрированная в кухонный ансамбль.',
         'Мебель была спроектирована для удовлетворения потребностей в хранении и организации без ущерба для эстетики. Игра цветов и текстур создает сбалансированную атмосферу с современными акцентами и чистыми линиями.',
         'В результате получилось целостное и функциональное пространство, где прочные материалы и продуманный дизайн способствуют созданию практичного и эстетичного жилья.'
       ]
@@ -265,7 +265,7 @@ export const Projects = [
         imgs: [P5img5]
       },
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P5img3]
       },
       {
@@ -280,27 +280,27 @@ export const Projects = [
   },
   // Img Project 6
   {
-    name: { ro: 'Project_6', ru: 'Проект_6' },
+    name: { ro: 'Proiect_6', ru: 'Проект_6' },
     yers: '2024',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 76,
     description: {
       ro: [
         'În acest proiect am realizat mobilier la comandă pentru întreaga locuință: bucătărie, living, antreu, baie și dormitor, cu un design coerent și aerisit, construit în jurul unor tonuri calde și finisaje elegante.',
-        'Materialele utilizate includ pal DSP bej, care oferă luminozitate și căldură, și MDF șponuit în nuanță deschisă, ce adaugă textură naturală și rafinament. În bucătărie a fost integrat un blat din piatră artificială, ales pentru rezistență și estetică. Mobilierul este completat cu fațade din sticlă, iar în zona de antreu — fațade cu oglindă, care contribuie la senzația de spațiu și eleganță.',
+        'Materialele utilizate includ PAL DSP bej, care oferă luminozitate și căldură, și MDF furniruit în nuanță deschisă, ce adaugă textură naturală și rafinament. În bucătărie a fost integrat un blat din piatră artificială, ales pentru rezistență și estetică. Mobilierul este completat cu fațade din sticlă, iar în zona de antreu — fațade cu oglindă, care contribuie la senzația de spațiu și eleganță.',
         'Proiectul include mânere profil din aluminiu, bandă LED pentru iluminare funcțională și decorativă, precum și furnitură Blum, recunoscută pentru fiabilitate și confort în utilizare.',
         'Rezultatul este un interior armonios, modern și bine organizat, care combină materiale de calitate cu un design atent gândit, adaptat perfect stilului de viață al clientului.'
       ],
       ru: [
         'В этом проекте мы изготовили мебель на заказ для всей квартиры: кухни, гостиной, прихожей, ванной и спальни с цельным и легким дизайном, построенным вокруг теплых тонов и элегантных отделок.',
-        'Использованные материалы включают бежевый DSP, который придает свет и тепло, и светлый шпонированный МДФ, добавляющий натуральную текстуру и изысканность. На кухне интегрирована столешница из искусственного камня, выбранная за прочность и эстетику. Мебель дополнена стеклянными фасадами, а в прихожей — фасадами с зеркалом, что добавляет ощущение пространства и элегантности.',
+        'Использованные материалы включают бежевую ДСП, которая придает свет и тепло, и светлый шпонированный МДФ, добавляющий натуральную текстуру и изысканность. На кухне интегрирована столешница из искусственного камня, выбранная за прочность и эстетику. Мебель дополнена стеклянными фасадами, а в прихожей — фасадами с зеркалом, что добавляет ощущение пространства и элегантности.',
         'Проект включает алюминиевые профильные ручки, светодиодную ленту для функциональной и декоративной подсветки, а также фурнитуру Blum, известную своей надежностью и комфортом в использовании.',
         'В результате получился гармоничный, современный и хорошо организованный интерьер, сочетающий качественные материалы с продуманным дизайном, идеально подходящий для образа жизни клиента.'
       ]
     },
     rooms: [
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P6img4]
       },
       {
@@ -323,27 +323,27 @@ export const Projects = [
   },
   // Img Project 7
   {
-    name: { ro: 'Project_7', ru: 'Проект_7' },
+    name: { ro: 'Proiect_7', ru: 'Проект_7' },
     yers: '2025',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 70,
     description: {
       ro: [
         'În acest proiect am realizat mobilier la comandă pentru întreaga locuință: bucătărie, antreu, baie și dormitor, cu un design coerent și aerisit, construit în jurul unor tonuri calde și finisaje elegante.',
-        'Materialele utilizate includ pal DSP bej, care oferă luminozitate și căldură. În bucătărie a fost integrat un blat, ales pentru rezistență și estetică. Mobilierul este completat cu fațade din sticlă, iar în zona de antreu — fațade cu oglindă, care contribuie la senzația de spațiu și eleganță.',
+        'Materialele utilizate includ PAL DSP bej, care oferă luminozitate și căldură. În bucătărie a fost integrat un blat, ales pentru rezistență și estetică. Mobilierul este completat cu fațade din sticlă, iar în zona de antreu — fațade cu oglindă, care contribuie la senzația de spațiu și eleganță.',
         'Proiectul include mânere profil din aluminiu, bandă LED pentru iluminare funcțională și decorativă, precum și furnitură Blum, recunoscută pentru fiabilitate și confort în utilizare.',
         'Rezultatul este un interior armonios, modern și bine organizat, care combină materiale de calitate cu un design atent gândit, adaptat perfect stilului de viață al clientului.'
       ],
       ru: [
         'В этом проекте мы изготовили мебель на заказ для всей квартиры: кухни, прихожей, ванной и спальни с цельным и легким дизайном, построенным вокруг теплых тонов и элегантных отделок.',
-        'Использованные материалы включают бежевый DSP, который придаёт свет и тепло. На кухне была интегрирована столешница, выбранная за прочность и эстетику. Мебель дополнена стеклянными фасадами, а в прихожей — фасадами с зеркалом, что добавляет ощущение пространства и элегантности.',
+        'Использованные материалы включают бежевую ДСП, которая придаёт свет и тепло. На кухне была интегрирована столешница, выбранная за прочность и эстетику. Мебель дополнена стеклянными фасадами, а в прихожей — фасадами с зеркалом, что добавляет ощущение пространства и элегантности.',
         'Проект включает алюминиевые профильные ручки, светодиодную ленту для функциональной и декоративной подсветки, а также фурнитуру Blum, известную своей надёжностью и комфортом в использовании.',
         'В результате получился гармоничный, современный и хорошо организованный интерьер, сочетающий качественные материалы с продуманным дизайном, идеально подходящий для образа жизни клиента.'
       ]
     },
     rooms: [
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P7img9, P7img8]
       },
       {
@@ -362,7 +362,7 @@ export const Projects = [
   },
   // Img Project 8
   {
-    name: { ro: 'Project_8', ru: 'Проект_8' },
+    name: { ro: 'Proiect_8', ru: 'Проект_8' },
     yers: '2025',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 55,
@@ -375,14 +375,14 @@ export const Projects = [
       ],
       ru: [
         'В этом проекте мы изготовили мебель на заказ для всей квартиры: кухни, прихожей, ванной и спальни с цельным и лёгким дизайном, построенным вокруг тёплых тонов и элегантных отделок.',
-        'В большинстве помещений использован серый DSP, который придаёт свет, сдержанность и утончённость, а для кухни — зелёный МДФ и шпонированный МДФ, добавляющие контраст, натуральную текстуру и изысканность. Мебель дополнена стеклянными фасадами, а в прихожей — фасадами с зеркалом, что усиливает ощущение пространства и элегантности.',
+        'В большинстве помещений использована серая ДСП, которая придаёт свет, сдержанность и утончённость, а для кухни — зелёный МДФ и шпонированный МДФ, добавляющие контраст, натуральную текстуру и изысканность. Мебель дополнена стеклянными фасадами, а в прихожей — фасадами с зеркалом, что усиливает ощущение пространства и элегантности.',
         'Проект включает алюминиевые профильные ручки, светодиодную ленту для функциональной и декоративной подсветки, а также фурнитуру Blum, известную своей надёжностью и комфортом в использовании.',
         'В результате получился гармоничный, современный и хорошо организованный интерьер, сочетающий качественные материалы с продуманным дизайном, идеально подходящий для образа жизни клиента.'
       ]
     },
     rooms: [
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P8img7, P8img5]
       },
       {
@@ -401,7 +401,7 @@ export const Projects = [
   },
   // Img Project 9
   {
-    name: { ro: 'Project_9', ru: 'Проект_9' },
+    name: { ro: 'Proiect_9', ru: 'Проект_9' },
     yers: '2026',
     city: { ro: 'Chișinău', ru: 'Кишинёв' },
     m2: 80,
@@ -414,14 +414,14 @@ export const Projects = [
       ],
       ru: [
         'В этом проекте мы изготовили мебель на заказ для всей квартиры: кухни, спальни, прихожей, ванной комнаты, гостиной и балкона, сохранив единый стиль и гармонию во всех пространствах.',
-        'Для мебели использован бежевый DSP, который делает интерьер светлым и уютным, а также DSP с текстурой дерева, добавляющий натуральность и тёплый акцент.',
+        'Для мебели использована бежевая ДСП, которая делает интерьер светлым и уютным, а также ДСП с текстурой дерева, добавляющая натуральность и тёплый акцент.',
         'Мебель дополнена встроенной LED-подсветкой, которая выполняет как функциональную, так и декоративную роль, подчёркивая формы и материалы.',
         'В результате получился современный, гармоничный и хорошо организованный интерьер, в котором тёплые материалы и продуманный дизайн создают комфортную атмосферу во всей квартире.'
       ]
     },
     rooms: [
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P9img1, P9img2]
       },
       {
@@ -452,9 +452,9 @@ export const Projects = [
   },
   // Img Project 10
   {
-    name: { ro: 'Project_10', ru: 'Проект_10' },
+    name: { ro: 'Proiect_10', ru: 'Проект_10' },
     yers: '2026',
-    city: { ro: 'Cojusna', ru: 'Кожушаны' },
+    city: { ro: 'Cojușna', ru: 'Кожушна' },
     m2: 100,
     description: {
       ro: [
@@ -465,7 +465,7 @@ export const Projects = [
       ],
       ru: [
         'В этом проекте мы изготовили мебель на заказ для всей квартиры: кухни, спальни, прихожей, ванной комнаты, гостиной и балкона, сохранив единый светлый стиль во всех пространствах.',
-        'Основным материалом стал белый DSP, который делает интерьер визуально более просторным, чистым и современным. Акценты из DSP с текстурой дерева добавляют тепла и создают естественный контраст.',
+        'Основным материалом стала белая ДСП, которая делает интерьер визуально более просторным, чистым и современным. Акценты из ДСП с текстурой дерева добавляют тепла и создают естественный контраст.',
         'Мебель дополнена встроенной LED-подсветкой, которая выполняет как функциональную, так и декоративную роль, подчёркивая линии и детали мебели.',
         'В результате получился светлый, современный и гармоничный интерьер, где белые поверхности сочетаются с натуральной текстурой дерева, создавая уютную и стильную атмосферу.'
       ]
@@ -476,7 +476,7 @@ export const Projects = [
         imgs: [P10img1, P10img7]
       },
       {
-        title: { ro: 'Bucatarie', ru: 'Кухня' },
+        title: { ro: 'Bucătărie', ru: 'Кухня' },
         imgs: [P10img4, P10img5, P10img6]
       },
       {
@@ -512,7 +512,7 @@ export const Projects = [
       ],
       ru: [
         'В этом проекте мы изготовили мебель и элементы интерьера на заказ для кафе Lili Bakery в Кишинёве — коммерческого пространства с романтической и утончённой атмосферой, вдохновлённой французской эстетикой.',
-        'Мы выполнили мебель для барной зоны с деревянной столешницей и поверхностью из искусственного камня, банкетки, обитые велюром цвета терракоты с органическими округлыми формами, декоративные стеллажи и сервисную мебель с фасадами из фрезерованного дерева.',
+        'Мы выполнили мебель для барной зоны со стойкой из массива дерева и столешницей из искусственного камня, банкетки плавных округлых форм, обитые розово-терракотовым велюром, декоративные стеллажи и сервисную мебель с фасадами из фрезерованного дерева.',
         'Отдельным акцентом проекта стала винтовая лестница с велюровой обивкой ступеней, сочетающая элегантность и функциональность. Атмосферная LED-подсветка и декоративные элементы из фрезерованного МДФ создают уникальный образ заведения.',
         'В результате получился цельный и запоминающийся интерьер, в котором каждый предмет мебели работает на визуальную идентичность бренда Lili Bakery.'
       ]

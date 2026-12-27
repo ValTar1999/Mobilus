@@ -54,13 +54,13 @@ const About = () => {
               {t('about', 'block1_desc')}
             </motion.p>
           </motion.div>
-          <video className='w-full h-full object-cover' poster={VideoCPImg} autoPlay loop muted preload="auto">
+          <video className='w-full h-full object-cover' poster={VideoCPImg} autoPlay loop muted playsInline preload="auto">
             <source src="https://885542.fs1.hubspotusercontent-na1.net/hubfs/885542/Consultation-and-proecting.mp4" type="video/mp4" />
           </video>
         </div>
 
         <div className="grid md:grid-cols-2 gap-10">
-          <video className='w-[500px] object-cover h-[750px]' poster={VideoPImg} autoPlay loop muted preload="auto">
+          <video className='w-[500px] object-cover h-[750px]' poster={VideoPImg} autoPlay loop muted playsInline preload="auto">
             <source src="https://885542.fs1.hubspotusercontent-na1.net/hubfs/885542/Inplemintation.mp4" type="video/mp4" />
           </video>
           <motion.div

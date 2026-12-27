@@ -77,7 +77,7 @@ const ProjectDetail = () => {
   }, [fullscreen, handleArrow]);
 
   if (!project) {
-    return <div className="text-center py-20">{t('notFound')}</div>;
+    return <div className="text-center py-20 text-zinc-50 text-xl font-dm-sans">{t('notFound')}</div>;
   }
 
   return (

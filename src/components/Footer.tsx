@@ -35,7 +35,7 @@ const Footer = () => {
                 </a>
                 <a
                   className="rounded-full bg-white hover:bg-zinc-200 text-zinc-900 transition-colors duration-500 px-4 py-1 text-sm leading-snug"
-                  href="viber://chat?number=+37360408481"
+                  href="viber://chat?number=%2B37360408481"
                   target="_blank"
                 >
                   Viber
