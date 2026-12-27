@@ -14,7 +14,7 @@ const translations = {
       years: "ani",
       founded: "Fondat in 2016",
       pro: "PRO",
-      pro_desc: "Comanda - 10 profosionali",
+      pro_desc: "Comanda - 10 profesioniști",
       projects: "Peste 150 de proiecte implementate"
     },
     projectsBlock: {
